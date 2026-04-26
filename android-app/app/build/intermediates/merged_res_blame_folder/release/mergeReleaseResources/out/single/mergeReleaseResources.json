@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "pro.ferruzca.univnube.app-release-34:/drawable_ic_uv_badge.xml.flat",
+        "source": "pro.ferruzca.univnube.app-main-35:/drawable/ic_uv_badge.xml"
+    },
+    {
+        "merged": "pro.ferruzca.univnube.app-release-34:/drawable_bg_surface_gradient.xml.flat",
+        "source": "pro.ferruzca.univnube.app-main-35:/drawable/bg_surface_gradient.xml"
+    },
+    {
+        "merged": "pro.ferruzca.univnube.app-release-34:/color_nav_item_color.xml.flat",
+        "source": "pro.ferruzca.univnube.app-main-35:/color/nav_item_color.xml"
+    },
+    {
+        "merged": "pro.ferruzca.univnube.app-release-34:/layout_activity_main.xml.flat",
+        "source": "pro.ferruzca.univnube.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "pro.ferruzca.univnube.app-release-34:/menu_main_navigation.xml.flat",
+        "source": "pro.ferruzca.univnube.app-main-35:/menu/main_navigation.xml"
+    },
+    {
+        "merged": "pro.ferruzca.univnube.app-release-34:/drawable_ic_univnube_launcher.xml.flat",
+        "source": "pro.ferruzca.univnube.app-main-35:/drawable/ic_univnube_launcher.xml"
+    }
+]

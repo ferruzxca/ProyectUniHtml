@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.UniVNube" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/primaryPink</item>
+        <item name="colorSecondary">@color/primaryPurple</item>
+        <item name="colorTertiary">@color/accentBlue</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/navSurface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowBackground">@color/bgDark</item>
+    </style>
+
+    <style name="Widget.UniVNube.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="titleTextColor">@color/textPrimary</item>
+        <item name="subtitleTextColor">@color/textSecondary</item>
+    </style>
+
+</resources>

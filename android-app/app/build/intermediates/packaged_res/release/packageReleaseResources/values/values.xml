@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accentBlue">#38BDF8</color>
+    <color name="bgDark">#050816</color>
+    <color name="black">#FF000000</color>
+    <color name="lineSoft">#33243D5A</color>
+    <color name="navSurface">#0A1021</color>
+    <color name="primaryPink">#F72585</color>
+    <color name="primaryPurple">#8B5CF6</color>
+    <color name="surfaceDark">#0D1326</color>
+    <color name="textPrimary">#F8FAFC</color>
+    <color name="textSecondary">#CBD5E1</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="apk_download_description">La descarga se guardará en Descargas para instalarla desde Android.</string>
+    <string name="apk_download_error">No fue posible iniciar la descarga.</string>
+    <string name="apk_download_started">La descarga comenzó en segundo plano.</string>
+    <string name="apk_download_title">Descargando APK</string>
+    <string name="app_name">UniVNube</string>
+    <string name="app_subtitle">Campus Android con video premium</string>
+    <string name="external_browser_error">No encontramos una app compatible para abrir este enlace.</string>
+    <string name="file_picker_title">Selecciona un archivo</string>
+    <string name="nav_apk">APK</string>
+    <string name="nav_courses">Cursos</string>
+    <string name="nav_dashboard">Panel</string>
+    <string name="nav_home">Inicio</string>
+    <string name="offline_message">No pudimos cargar UniVNube. Reintenta o abre el portal en el navegador del dispositivo.</string>
+    <string name="offline_title">Sin conexión</string>
+    <string name="open_browser">Abrir en Chrome</string>
+    <string name="retry">Reintentar</string>
+    <style name="Theme.UniVNube" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/primaryPink</item>
+        <item name="colorSecondary">@color/primaryPurple</item>
+        <item name="colorTertiary">@color/accentBlue</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/navSurface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowBackground">@color/bgDark</item>
+    </style>
+    <style name="Widget.UniVNube.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="titleTextColor">@color/textPrimary</item>
+        <item name="subtitleTextColor">@color/textSecondary</item>
+    </style>
+</resources>

@@ -1,0 +1,13 @@
+/.env
+/storage/logs/*.log
+/storage/cache/*
+/storage/certificates/*.pdf
+/storage/exports/*.csv
+/storage/uploads/avatars/*
+/storage/uploads/apk/*
+/storage/uploads/course-covers/*
+/storage/uploads/course-materials/*
+/storage/uploads/course-thumbs/*
+/storage/uploads/course-videos/*
+!/storage/uploads/**/.gitkeep
+

@@ -1,0 +1,19 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    RewriteRule ^assets/(.*)$ public/assets/$1 [L,QSA]
+    RewriteRule ^storage/(.*)$ public/storage/$1 [L,QSA]
+    RewriteRule ^(?:app|bootstrap|config|database|routes|scripts|vendor)(?:/|$) - [F,L,NC]
+    RewriteRule ^(?:README|DEPLOY_HOSTINGER)\.md$ - [F,L,NC]
+    RewriteRule ^(?:composer\.(?:json|lock)|\.env(?:\.example)?|\.gitignore)$ - [F,L,NC]
+    RewriteRule \.(?:md|sql|log|ini|ya?ml|toml|dist)$ - [F,L,NC]
+
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    RewriteRule ^ index.php [L,QSA]
+</IfModule>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UniVNube</string>
+    <string name="app_subtitle">Campus Android con video premium</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_courses">Cursos</string>
+    <string name="nav_dashboard">Panel</string>
+    <string name="nav_apk">APK</string>
+    <string name="offline_title">Sin conexión</string>
+    <string name="offline_message">No pudimos cargar UniVNube. Reintenta o abre el portal en el navegador del dispositivo.</string>
+    <string name="retry">Reintentar</string>
+    <string name="open_browser">Abrir en Chrome</string>
+    <string name="file_picker_title">Selecciona un archivo</string>
+    <string name="apk_download_title">Descargando APK</string>
+    <string name="apk_download_description">La descarga se guardará en Descargas para instalarla desde Android.</string>
+    <string name="apk_download_started">La descarga comenzó en segundo plano.</string>
+    <string name="apk_download_error">No fue posible iniciar la descarga.</string>
+    <string name="external_browser_error">No encontramos una app compatible para abrir este enlace.</string>
+</resources>
